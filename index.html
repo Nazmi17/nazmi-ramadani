@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Translation Portfolio — M. Nazmi Ramadani Naja</title>
+<meta name="description" content="English–Indonesian translator specializing in IT documentation and gaming localization. Software Engineering background, 7 years formal English training.">
+<meta property="og:title" content="Translation Portfolio — M. Nazmi Ramadani Naja">
+<meta property="og:description" content="English–Indonesian translator specializing in IT documentation and gaming localization.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.nazmiramadani.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --paper: #faf9f7;
+    --accent: #2d5a7b;
+    --accent-light: #e8f0f6;
+    --muted: #6b7280;
+    --border: #e2e0dc;
+    --source-bg: #f5f3ef;
+    --target-bg: #eef4f8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .container { max-width: 900px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    padding: 64px 0 48px;
+    border-bottom: 2px solid var(--ink);
+    margin-bottom: 48px;
+  }
+
+  .header-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+
+  header h1 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+  }
+
+  header .subtitle {
+    font-size: 1.1rem;
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 16px;
+  }
+
+  header .contact {
+    font-size: 0.88rem;
+    color: var(--muted);
+  }
+
+  header .contact a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.2s;
+  }
+
+  header .contact a:hover { border-bottom-color: var(--accent); }
+
+  .cta-btn {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 10px 22px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background 0.2s, transform 0.1s;
+    margin-top: 4px;
+  }
+
+  .cta-btn:hover {
+    background: #1e3f57;
+    transform: translateY(-1px);
+  }
+
+  .about {
+    margin-bottom: 56px;
+    font-size: 1.02rem;
+    color: #374151;
+    max-width: 720px;
+  }
+
+  .specs {
+    display: flex;
+    gap: 32px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+  }
+
+  .spec {
+    background: var(--accent-light);
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--accent);
+  }
+
+  h2 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 32px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sample {
+    margin-bottom: 56px;
+  }
+
+  .sample-header {
+    margin-bottom: 20px;
+  }
+
+  .sample-header h3 {
+    font-family: 'Source Serif 4', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+
+  .sample-header .tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: var(--accent);
+    background: var(--accent-light);
+    padding: 3px 10px;
+    border-radius: 3px;
+  }
+
+  .translation-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .translation-pair .col {
+    padding: 24px;
+    font-size: 0.92rem;
+    line-height: 1.75;
+  }
+
+  .translation-pair .source {
+    background: var(--source-bg);
+    border-right: 1px solid var(--border);
+  }
+
+  .translation-pair .target {
+    background: var(--target-bg);
+  }
+
+  .col-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+
+  .translator-note {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  .translator-note strong {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  footer {
+    margin-top: 64px;
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  @media (max-width: 640px) {
+    header h1 { font-size: 1.8rem; }
+    .header-top { flex-direction: column; }
+    .translation-pair { grid-template-columns: 1fr; }
+    .translation-pair .source { border-right: none; border-bottom: 1px solid var(--border); }
+    .specs { gap: 12px; }
+    .spec { font-size: 0.8rem; padding: 8px 14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <div class="header-top">
+      <div>
+        <h1>M. Nazmi Ramadani Naja</h1>
+        <div class="subtitle">English → Indonesian Translator · IT & Gaming Specialist</div>
+        <div class="contact">
+          <a href="mailto:ramadaninazmi47@gmail.com">ramadaninazmi47@gmail.com</a> ·
+          <a href="tel:+6285781054826">(+62) 857-8105-4826</a> ·
+          <a href="https://www.nazmiramadani.com">nazmiramadani.com</a>
+        </div>
+      </div>
+      <a href="mailto:ramadaninazmi47@gmail.com?subject=Translation%20Inquiry" class="cta-btn">Get a Quote</a>
+    </div>
+  </header>
+
+  <div class="about">
+    <p>Bilingual English–Indonesian translator with a Software Engineering background and 7 years of formal English training at Armidale English College. I specialize in IT documentation and gaming content, translating with both linguistic accuracy and genuine technical understanding.</p>
+    <div class="specs">
+      <span class="spec">Languages: EN → ID</span>
+      <span class="spec">Capacity: 2,000–3,000 words/day</span>
+      <span class="spec">Specialization: IT · Gaming</span>
+    </div>
+  </div>
+
+  <h2>Translation Samples</h2>
+
+  <!-- Sample 1 -->
+  <div class="sample">
+    <div class="sample-header">
+      <h3>API Authentication Guide</h3>
+      <span class="tag">IT Documentation</span>
+    </div>
+    <div class="translation-pair">
+      <div class="col source" lang="en">
+        <span class="col-label">English (Source)</span>
+        <strong>Getting Started with API Authentication</strong><br><br>
+        Before making requests to the API, you must authenticate using a Bearer token. To generate your token, navigate to Settings > API Keys and click "Generate New Key." Store this key securely — it will only be displayed once. Include the token in the Authorization header of every request. If your token expires or is compromised, revoke it immediately and generate a new one. Requests made without a valid token will return a 401 Unauthorized error.
+      </div>
+      <div class="col target" lang="id">
+        <span class="col-label">Indonesian (Translation)</span>
+        <strong>Memulai dengan Autentikasi API</strong><br><br>
+        Sebelum membuat request ke API, Anda harus melakukan autentikasi menggunakan Bearer token. Untuk membuat token Anda, pergi ke Settings > API Keys dan klik "Generate New Key." Simpan key ini di tempat yang aman, key ini hanya akan ditampilkan sekali. Masukkan token tersebut di Authorization header untuk setiap request. Jika token Anda kedaluwarsa atau diretas, segera cabut hak aksesnya dan buat yang baru. Request yang dibuat tanpa token yang valid akan mengembalikan error 401 Unauthorized.
+      </div>
+    </div>
+    <p class="translator-note"><strong>Translator's note:</strong> Technical terms such as "Bearer token," "Authorization header," and "401 Unauthorized" were kept in English. It's a standard practice in Indonesian IT documentation, where these terms appear untranslated in actual interfaces and developer references.</p>
+  </div>
+
+  <!-- Sample 2 -->
+  <div class="sample">
+    <div class="sample-header">
+      <h3>Hollow Knight: Silksong — Game Description</h3>
+      <span class="tag">Gaming Localization</span>
+    </div>
+    <div class="translation-pair">
+      <div class="col source" lang="en">
+        <span class="col-label">English (Source)</span>
+        <strong>Hollow Knight: Silksong</strong> takes everything that made the original great and pushes it further. Players control Hornet as she fights her way through a haunted kingdom filled with deadly traps, brutal bosses, and hidden secrets. The combat is fast and unforgiving, every encounter demands precision, patience, and pattern recognition. New tools and abilities unlock fresh approaches to exploration, encouraging players to revisit areas they thought they'd already conquered. It's not just a sequel; it's a reinvention.
+      </div>
+      <div class="col target" lang="id">
+        <span class="col-label">Indonesian (Translation)</span>
+        <strong>Hollow Knight: Silksong</strong> mengambil semua aspek yang membuat game originalnya luar biasa dan mendorongnya lebih jauh lagi. Pemain mengontrol Hornet saat dia bertarung melewati kerajaan mencekam yang dipenuhi jebakan mematikan, bos-bos brutal, dan rahasia tersembunyi. Pertarungannya cepat dan tidak memberi ampun, setiap pertempuran menuntut presisi, kesabaran, dan pengenalan pola serangan. Perlengkapan serta kemampuan baru membuka pendekatan segar dalam eksplorasi, mendorong pemain untuk mengunjungi kembali area yang mereka kira sudah dikuasai. Ini bukan sekadar sequel — ini adalah penciptaan ulang.
+      </div>
+    </div>
+    <p class="translator-note"><strong>Translator's note:</strong> "Reinvention" was translated as <em>penciptaan ulang</em> rather than the more literal <em>penemuan kembali</em> to preserve the creative, transformative connotation of the original, important for marketing copy where tone carries weight.</p>
+  </div>
+
+  <!-- Sample 3 -->
+  <div class="sample">
+    <div class="sample-header">
+      <h3>Unity Health System Tutorial</h3>
+      <span class="tag">Game Dev / Technical</span>
+    </div>
+    <div class="translation-pair">
+      <div class="col source" lang="en">
+        <span class="col-label">English (Source)</span>
+        <strong>Implementing a Basic Health System in Unity</strong><br><br>
+        Every action game needs a health system. Start by creating a new C# script called PlayerHealth. Declare an integer variable for maximum health and another for current health. In the Start method, set current health equal to max health. Then write a public TakeDamage function that subtracts the damage amount from current health. If current health drops to zero or below, call a Die function that disables the player object and triggers the game over screen.
+      </div>
+      <div class="col target" lang="id">
+        <span class="col-label">Indonesian (Translation)</span>
+        <strong>Mengimplementasikan Basic Health System di Unity</strong><br><br>
+        Setiap game aksi membutuhkan health system. Mulai dengan membuat script C# baru bernama PlayerHealth. Deklarasikan sebuah variable integer untuk maximum health dan satu lagi untuk current health. Di method Start, atur current health sama dengan max health. Lalu buat sebuah function public TakeDamage yang mengurangi jumlah damage dari current health. Jika current health turun ke 0 atau di bawahnya, panggil fungsi Die yang menonaktifkan objek pemain dan men-trigger layar game over.
+      </div>
+    </div>
+    <p class="translator-note"><strong>Translator's note:</strong> Code identifiers (PlayerHealth, TakeDamage, Start, Die) were left untranslated. Indonesian game dev tutorials consistently follow this convention, as readers expect them to match the actual code they will write.</p>
+  </div>
+
+  <!-- Sample 4 -->
+  <div class="sample">
+    <div class="sample-header">
+      <h3>Mobile App Onboarding — UI Strings</h3>
+      <span class="tag">App Localization</span>
+    </div>
+    <div class="translation-pair">
+      <div class="col source" lang="en">
+        <span class="col-label">English (Source)</span>
+        <strong>Welcome to Vaultly</strong><br><br>
+        Keep everything in one place. Vaultly lets you store, organize, and share your files securely, from anywhere, on any device.<br><br>
+        <em>Allow Notifications</em> — Stay updated when someone shares a file with you or when an upload completes.<br><br>
+        <em>Enable Biometric Login</em> — Use Face ID or fingerprint to sign in instantly. You can always change this later in Settings.<br><br>
+        <em>Skip for now</em>
+      </div>
+      <div class="col target" lang="id">
+        <span class="col-label">Indonesian (Translation)</span>
+        <strong>Selamat Datang di Vaultly</strong><br><br>
+        Simpan semuanya di satu tempat. Vaultly memungkinkan Anda menyimpan, mengorganisir, dan berbagi file dengan aman — dari mana saja, di perangkat apa pun.<br><br>
+        <em>Izinkan Notifikasi</em> — Dapatkan pemberitahuan saat seseorang berbagi file dengan Anda atau saat unggahan selesai.<br><br>
+        <em>Aktifkan Login Biometrik</em> — Gunakan Face ID atau sidik jari untuk masuk secara instan. Anda selalu dapat mengubah ini nanti di Pengaturan.<br><br>
+        <em>Lewati untuk sekarang</em>
+      </div>
+    </div>
+    <p class="translator-note"><strong>Translator's note:</strong> UI strings require especially tight, action-oriented phrasing. "Skip for now" became <em>Lewati untuk sekarang</em> rather than the wordier <em>Lewati langkah ini untuk saat ini</em> — mobile UI demands brevity to fit button labels and avoid text truncation.</p>
+  </div>
+
+  <footer>
+    &copy; 2026 M. Nazmi Ramadani Naja · Translation Portfolio
+  </footer>
+</div>
+
+</body>
+</html>
